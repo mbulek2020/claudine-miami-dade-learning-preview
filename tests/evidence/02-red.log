@@ -1,0 +1,28 @@
+test_five_arbitrary_categories_and_explicit_bodies (test_build.ParserTests.test_five_arbitrary_categories_and_explicit_bodies) ... FAIL
+test_reject_invalid_metadata_before_output (test_build.ParserTests.test_reject_invalid_metadata_before_output) ... ERROR
+test_miami_dade_shell_and_single_config_date (test_build.ScopeTests.test_miami_dade_shell_and_single_config_date) ... ok
+
+======================================================================
+ERROR: test_reject_invalid_metadata_before_output (test_build.ParserTests.test_reject_invalid_metadata_before_output)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/marcio/claudine-miami-dade-learning-preview/tests/test_build.py", line 90, in test_reject_invalid_metadata_before_output
+    build.load_articles(content)
+    ~~~~~~~~~~~~~~~~~~~^^^^^^^^^
+TypeError: load_articles() takes 0 positional arguments but 1 was given
+
+======================================================================
+FAIL: test_five_arbitrary_categories_and_explicit_bodies (test_build.ParserTests.test_five_arbitrary_categories_and_explicit_bodies)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/marcio/claudine-miami-dade-learning-preview/tests/test_build.py", line 65, in test_five_arbitrary_categories_and_explicit_bodies
+    self.assertIn('content_dir', __import__('inspect').signature(build.load_articles).parameters,
+    ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+                  'Parser needs explicit input directory for isolated fixtures')
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 'content_dir' not found in mappingproxy(OrderedDict()) : Parser needs explicit input directory for isolated fixtures
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.004s
+
+FAILED (failures=1, errors=1)

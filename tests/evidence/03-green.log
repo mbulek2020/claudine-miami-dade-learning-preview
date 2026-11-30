@@ -1,0 +1,9 @@
+test_five_arbitrary_categories_and_explicit_bodies (test_build.ParserTests.test_five_arbitrary_categories_and_explicit_bodies) ... ok
+test_reject_invalid_metadata_before_output (test_build.ParserTests.test_reject_invalid_metadata_before_output) ... ok
+test_miami_dade_shell_and_single_config_date (test_build.ScopeTests.test_miami_dade_shell_and_single_config_date) ... ok
+test_complete_site_cli_subpath_links_text_native_toc_and_search (test_build.SiteTests.test_complete_site_cli_subpath_links_text_native_toc_and_search) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.594s
+
+OK

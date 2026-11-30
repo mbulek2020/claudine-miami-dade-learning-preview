@@ -1,0 +1,15 @@
+test_miami_dade_shell_and_single_config_date (test_build.ScopeTests.test_miami_dade_shell_and_single_config_date) ... FAIL
+
+======================================================================
+FAIL: test_miami_dade_shell_and_single_config_date (test_build.ScopeTests.test_miami_dade_shell_and_single_config_date)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/marcio/claudine-miami-dade-learning-preview/tests/test_build.py", line 13, in test_miami_dade_shell_and_single_config_date
+    self.assertTrue((ROOT / 'site_config.json').exists(), 'Miami-Dade config not implemented')
+    ~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: False is not true : Miami-Dade config not implemented
+
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+FAILED (failures=1)

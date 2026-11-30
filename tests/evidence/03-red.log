@@ -1,0 +1,27 @@
+test_five_arbitrary_categories_and_explicit_bodies (test_build.ParserTests.test_five_arbitrary_categories_and_explicit_bodies) ... ok
+test_reject_invalid_metadata_before_output (test_build.ParserTests.test_reject_invalid_metadata_before_output) ... ok
+test_miami_dade_shell_and_single_config_date (test_build.ScopeTests.test_miami_dade_shell_and_single_config_date) ... ok
+test_complete_site_cli_subpath_links_text_native_toc_and_search (test_build.SiteTests.test_complete_site_cli_subpath_links_text_native_toc_and_search) ... FAIL
+
+======================================================================
+FAIL: test_complete_site_cli_subpath_links_text_native_toc_and_search (test_build.SiteTests.test_complete_site_cli_subpath_links_text_native_toc_and_search)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/marcio/claudine-miami-dade-learning-preview/tests/test_build.py", line 112, in test_complete_site_cli_subpath_links_text_native_toc_and_search
+    self.assertEqual(result.returncode, 0, result.stdout + result.stderr)
+    ~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+AssertionError: 1 != 0 : Traceback (most recent call last):
+  File "/home/marcio/claudine-miami-dade-learning-preview/build.py", line 140, in <module>
+    build()
+    ~~~~~^^
+  File "/home/marcio/claudine-miami-dade-learning-preview/build.py", line 126, in build
+    articles = load_articles()
+  File "/home/marcio/claudine-miami-dade-learning-preview/build.py", line 19, in load_articles
+    raise ValueError('Expected exactly five reviewed draft inputs; content is not ready')
+ValueError: Expected exactly five reviewed draft inputs; content is not ready
+
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.096s
+
+FAILED (failures=1)
